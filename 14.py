@@ -21,3 +21,4 @@ print("After pop:", nums)
 print("Sum:", sum(nums))
 print("Max:", max(nums))
 print("Min:", min(nums))
+
